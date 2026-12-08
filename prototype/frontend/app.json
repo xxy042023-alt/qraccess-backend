@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Gatehouse",
+    "slug": "gatehouse",
+    "version": "2.0.0",
+    "userInterfaceStyle": "light",
+    "web": { "bundler": "metro" }
+  }
+}
